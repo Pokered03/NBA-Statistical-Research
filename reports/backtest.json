@@ -1,11 +1,11 @@
 {
-  "n": 1737,
-  "brier": 0.20816312770007933,
+  "n": 1742,
+  "brier": 0.20840352222026698,
   "baseline_brier": 0.25,
-  "accuracy": 0.6770293609671848,
-  "margin_mae": 11.699783519310335,
-  "total_mae": 15.141297300006716,
-  "ece": 0.02096778757061845,
+  "accuracy": 0.6762342135476463,
+  "margin_mae": 11.710754249087861,
+  "total_mae": 15.135759565445808,
+  "ece": 0.02034819547980266,
   "calibration_bins": [
     {
       "lower": 0.0,
@@ -21,9 +21,9 @@
     },
     {
       "lower": 0.2,
-      "n": 156,
-      "predicted": 0.2590437198642559,
-      "observed": 0.23717948717948717
+      "n": 157,
+      "predicted": 0.2588819041283857,
+      "observed": 0.24203821656050956
     },
     {
       "lower": 0.3,
@@ -33,21 +33,21 @@
     },
     {
       "lower": 0.4,
-      "n": 292,
-      "predicted": 0.4526176060845578,
-      "observed": 0.4520547945205479
+      "n": 294,
+      "predicted": 0.45282739925144216,
+      "observed": 0.4523809523809524
     },
     {
       "lower": 0.5,
-      "n": 333,
-      "predicted": 0.550046018333484,
-      "observed": 0.5705705705705706
+      "n": 334,
+      "predicted": 0.5498972725461332,
+      "observed": 0.5688622754491018
     },
     {
       "lower": 0.6,
-      "n": 290,
-      "predicted": 0.6463569739877703,
-      "observed": 0.6655172413793103
+      "n": 291,
+      "predicted": 0.6464542992027794,
+      "observed": 0.6666666666666666
     },
     {
       "lower": 0.7,
@@ -68,15 +68,15 @@
       "observed": 0.8888888888888888
     }
   ],
-  "margin_interval_80_coverage": 0.7760506620610248,
+  "margin_interval_80_coverage": 0.7755453501722158,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 2132,
   "calibration_through": "2025-03-14",
   "test_from": "2025-03-15",
-  "test_through": "2026-11-27",
-  "oos_games": 3869,
+  "test_through": "2026-11-28",
+  "oos_games": 3874,
   "calibrator": {
     "intercept": -0.05878961525804107,
     "slope": 1.0588683495329911
@@ -86,8 +86,8 @@
   "margin_q90": 17.359649008583645,
   "total_q10": -24.873001536599855,
   "total_q90": 23.421170024799437,
-  "baseline_margin_mae": 13.386871860668014,
-  "baseline_total_mae": 15.967165973253989,
+  "baseline_margin_mae": 13.390690635665273,
+  "baseline_total_mae": 15.947024976946889,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -113,8 +113,8 @@
     "margin_mae": 10.778930876177439
   },
   "late": {
-    "n": 1573,
-    "margin_mae": 11.79579104217988
+    "n": 1578,
+    "margin_mae": 11.807597742850415
   },
-  "generated_at": "2026-11-28T18:17:15.556074+00:00"
+  "generated_at": "2026-11-29T18:44:22.045670+00:00"
 }
