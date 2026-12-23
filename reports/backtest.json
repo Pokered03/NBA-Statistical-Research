@@ -1,11 +1,11 @@
 {
-  "n": 1806,
-  "brier": 0.2106253237545158,
+  "n": 1809,
+  "brier": 0.21075183182477322,
   "baseline_brier": 0.25,
-  "accuracy": 0.6722037652270211,
-  "margin_mae": 11.602799118263027,
-  "total_mae": 15.10413384460037,
-  "ece": 0.02220296045293714,
+  "accuracy": 0.6721945826423439,
+  "margin_mae": 11.600412934904453,
+  "total_mae": 15.112642850325186,
+  "ece": 0.022363645957025977,
   "calibration_bins": [
     {
       "lower": 0.0,
@@ -27,15 +27,15 @@
     },
     {
       "lower": 0.3,
-      "n": 228,
-      "predicted": 0.35319895899799314,
-      "observed": 0.32894736842105265
+      "n": 229,
+      "predicted": 0.35331860636771334,
+      "observed": 0.3318777292576419
     },
     {
       "lower": 0.4,
-      "n": 308,
-      "predicted": 0.4523133367496162,
-      "observed": 0.4253246753246753
+      "n": 310,
+      "predicted": 0.4525458015176561,
+      "observed": 0.42258064516129035
     },
     {
       "lower": 0.5,
@@ -68,15 +68,15 @@
       "observed": 0.9285714285714286
     }
   ],
-  "margin_interval_80_coverage": 0.7846068660022149,
+  "margin_interval_80_coverage": 0.7849640685461581,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
   "calibration_n": 2217,
   "calibration_through": "2025-03-25",
   "test_from": "2025-03-26",
-  "test_through": "2026-12-21",
-  "oos_games": 4023,
+  "test_through": "2026-12-22",
+  "oos_games": 4026,
   "calibrator": {
     "intercept": -0.04414691558415561,
     "slope": 1.0487084231108281
@@ -86,8 +86,8 @@
   "margin_q90": 17.71394676629506,
   "total_q10": -24.76932092649756,
   "total_q90": 23.412490405877463,
-  "baseline_margin_mae": 13.18818895746598,
-  "baseline_total_mae": 15.821671039535202,
+  "baseline_margin_mae": 13.182020435633001,
+  "baseline_total_mae": 15.825140557660495,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -113,8 +113,8 @@
     "margin_mae": 10.778930876177439
   },
   "late": {
-    "n": 1642,
-    "margin_mae": 11.685085593112012
+    "n": 1645,
+    "margin_mae": 11.682311450181796
   },
-  "generated_at": "2026-12-22T17:35:33.262488+00:00"
+  "generated_at": "2026-12-23T17:25:11.768071+00:00"
 }
