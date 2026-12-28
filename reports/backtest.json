@@ -1,93 +1,93 @@
 {
-  "n": 1823,
-  "brier": 0.21139748514828646,
+  "n": 1828,
+  "brier": 0.21171778512447675,
   "baseline_brier": 0.25,
-  "accuracy": 0.6725178277564454,
-  "margin_mae": 11.63191667849443,
-  "total_mae": 15.124776305862602,
-  "ece": 0.02532074393414802,
+  "accuracy": 0.6728665207877462,
+  "margin_mae": 11.623547316824226,
+  "total_mae": 15.106052781290114,
+  "ece": 0.027529941900861724,
   "calibration_bins": [
     {
       "lower": 0.0,
       "n": 3,
-      "predicted": 0.08793787489461728,
+      "predicted": 0.08748811167910775,
       "observed": 0.0
     },
     {
       "lower": 0.1,
       "n": 46,
-      "predicted": 0.16717254350027091,
+      "predicted": 0.16665959490110335,
       "observed": 0.21739130434782608
     },
     {
       "lower": 0.2,
-      "n": 158,
-      "predicted": 0.2583631904259593,
-      "observed": 0.22151898734177214
+      "n": 156,
+      "predicted": 0.25758224709620164,
+      "observed": 0.22435897435897437
     },
     {
       "lower": 0.3,
-      "n": 234,
-      "predicted": 0.35318544943044167,
-      "observed": 0.3247863247863248
+      "n": 235,
+      "predicted": 0.35328162809318525,
+      "observed": 0.32340425531914896
     },
     {
       "lower": 0.4,
-      "n": 311,
-      "predicted": 0.45228074946066604,
-      "observed": 0.4212218649517685
+      "n": 312,
+      "predicted": 0.45222032865103756,
+      "observed": 0.4198717948717949
     },
     {
       "lower": 0.5,
-      "n": 353,
-      "predicted": 0.5497811047401445,
-      "observed": 0.5750708215297451
+      "n": 355,
+      "predicted": 0.549961438264231,
+      "observed": 0.5802816901408451
     },
     {
       "lower": 0.6,
       "n": 316,
-      "predicted": 0.6472638360325351,
-      "observed": 0.6329113924050633
+      "predicted": 0.6475760117428278,
+      "observed": 0.629746835443038
     },
     {
       "lower": 0.7,
-      "n": 259,
-      "predicted": 0.7483590828477569,
-      "observed": 0.7722007722007722
+      "n": 262,
+      "predicted": 0.7481806851640819,
+      "observed": 0.7709923664122137
     },
     {
       "lower": 0.8,
-      "n": 128,
-      "predicted": 0.8393391193532551,
-      "observed": 0.8515625
+      "n": 127,
+      "predicted": 0.8393138061456642,
+      "observed": 0.8582677165354331
     },
     {
       "lower": 0.9,
-      "n": 15,
-      "predicted": 0.9161656830824009,
-      "observed": 0.9333333333333333
+      "n": 16,
+      "predicted": 0.915646181482264,
+      "observed": 0.875
     }
   ],
-  "margin_interval_80_coverage": 0.7794843664289632,
+  "margin_interval_80_coverage": 0.7806345733041575,
   "version": "adjusted-score-v1",
   "status": "tested",
   "gate": true,
-  "calibration_n": 2231,
-  "calibration_through": "2025-03-27",
-  "test_from": "2025-03-28",
-  "test_through": "2026-12-26",
-  "oos_games": 4054,
+  "calibration_n": 2238,
+  "calibration_through": "2025-03-28",
+  "test_from": "2025-03-29",
+  "test_through": "2026-12-27",
+  "oos_games": 4066,
   "calibrator": {
-    "intercept": -0.04786398117836462,
-    "slope": 1.0527919607485543
+    "intercept": -0.047563636040547703,
+    "slope": 1.0555140743855478
   },
-  "margin_sd": 14.33127770144374,
-  "margin_q10": -18.12083729187053,
-  "margin_q90": 17.53253011119736,
-  "total_q10": -24.721679565075817,
-  "total_q90": 23.405546710739884,
-  "baseline_margin_mae": 13.1868371597482,
-  "baseline_total_mae": 15.815663034452376,
+  "margin_sd": 14.336135473010781,
+  "margin_q10": -18.128304666528695,
+  "margin_q90": 17.583346714508323,
+  "total_q10": -24.704708662093736,
+  "total_q90": 23.40237809546663,
+  "baseline_margin_mae": 13.164473023944286,
+  "baseline_total_mae": 15.801165054126857,
   "reason": "Gate requires >=200 calibration and test games, ECE <=0.10, Brier better than 50%, successful calibration. Thresholds are engineering safeguards, not proof of profitability.",
   "exclusions": "Draws excluded from win calibration; all scoring includes overtime/shootout scores as reported. No historical market prices are available; spread/total category reliability is unvalidated.",
   "market_validation": {
@@ -113,8 +113,8 @@
     "margin_mae": 10.778930876177439
   },
   "late": {
-    "n": 1659,
-    "margin_mae": 11.71623836118279
+    "n": 1664,
+    "margin_mae": 11.70679076409951
   },
-  "generated_at": "2026-12-27T16:59:33.021192+00:00"
+  "generated_at": "2026-12-28T20:52:03.198012+00:00"
 }
